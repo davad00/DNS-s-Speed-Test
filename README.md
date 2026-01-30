@@ -10,31 +10,34 @@ A fast, beautiful, and cross-platform DNS speed testing tool built with Rust and
 
 - 🚀 **Fast & Efficient**: Built with Rust for maximum performance
 - 🎨 **Beautiful GUI**: Modern, intuitive interface using egui
-- 📊 **Comprehensive Testing**: Tests 10 popular DNS providers across 5 domains
+- 📊 **Comprehensive Testing**: Tests 10 popular DNS providers with both primary and secondary servers
 - 📈 **Detailed Results**: Shows average, min, max response times and success rates
 - 🏆 **Ranked Results**: Automatically sorts providers by speed
 - 💻 **Cross-Platform**: Works on Windows, Linux, and macOS
+- 📋 **Easy Copy**: Click any result to view and copy DNS addresses
 
 ## 📥 Download
 
 Download the latest release for your platform:
 
-- [Windows (x64)](https://github.com/yourusername/dns-speed-tester/releases/latest/download/dns-speed-tester-windows-x64.exe)
-- [Linux (x64)](https://github.com/yourusername/dns-speed-tester/releases/latest/download/dns-speed-tester-linux-x64)
-- [macOS (x64)](https://github.com/yourusername/dns-speed-tester/releases/latest/download/dns-speed-tester-macos-x64)
+- [Windows (x64)](https://github.com/davad00/DNS-s-Speed-Test/releases/latest/download/dns-speed-tester-windows-x64.exe)
+- [Linux (x64)](https://github.com/davad00/DNS-s-Speed-Test/releases/latest/download/dns-speed-tester-linux-x64)
+- [macOS (x64)](https://github.com/davad00/DNS-s-Speed-Test/releases/latest/download/dns-speed-tester-macos-x64)
 
 ## 🎯 Tested DNS Providers
 
-- Cloudflare (1.1.1.1)
-- Google (8.8.8.8)
-- Quad9 (9.9.9.9)
-- OpenDNS (208.67.222.222)
-- Comodo (8.26.56.26)
-- AdGuard (94.140.14.14)
-- CleanBrowsing (185.228.168.9)
-- Alternate DNS (76.76.19.19)
-- DNS.WATCH (84.200.69.80)
-- Yandex DNS (77.88.8.8)
+Each provider is tested with both primary and secondary DNS servers:
+
+- **Cloudflare** - 1.1.1.1 & 1.0.0.1
+- **Google** - 8.8.8.8 & 8.8.4.4
+- **Quad9** - 9.9.9.9 & 149.112.112.112
+- **OpenDNS** - 208.67.222.222 & 208.67.220.220
+- **Comodo** - 8.26.56.26 & 8.20.247.20
+- **AdGuard** - 94.140.14.14 & 94.140.15.15
+- **CleanBrowsing** - 185.228.168.9 & 185.228.169.9
+- **Alternate DNS** - 76.76.19.19 & 76.223.122.150
+- **DNS.WATCH** - 84.200.69.80 & 84.200.70.40
+- **Yandex DNS** - 77.88.8.8 & 77.88.8.1
 
 ## 🛠️ Building from Source
 
@@ -46,8 +49,8 @@ Download the latest release for your platform:
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/dns-speed-tester.git
-cd dns-speed-tester
+git clone https://github.com/davad00/DNS-s-Speed-Test.git
+cd DNS-s-Speed-Test
 
 # Build the project
 cargo build --release
@@ -62,9 +65,10 @@ The compiled executable will be in `target/release/dns-speed-tester` (or `.exe` 
 
 1. Launch the application
 2. Click the "▶ Start Test" button
-3. Wait for the tests to complete (usually 10-30 seconds)
+3. Wait for the tests to complete (usually 30-60 seconds)
 4. View the ranked results with detailed statistics
-5. Click "🔄 Test Again" to run another test
+5. Click any result to see and copy DNS addresses
+6. Click "🔄 Test Again" to run another test
 
 ## 📊 Understanding Results
 
@@ -97,9 +101,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📧 Contact
 
-Your Name - [@yourtwitter](https://twitter.com/yourtwitter)
-
-Project Link: [https://github.com/yourusername/dns-speed-tester](https://github.com/yourusername/dns-speed-tester)
+Project Link: [https://github.com/davad00/DNS-s-Speed-Test](https://github.com/davad00/DNS-s-Speed-Test)
 
 ---
 

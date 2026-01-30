@@ -2,9 +2,10 @@
 name = "dns-speed-tester"
 version = "0.1.0"
 edition = "2021"
-authors = ["Your Name <your.email@example.com>"]
+authors = ["davad00"]
 description = "A fast and beautiful DNS speed testing tool"
 license = "MIT"
+repository = "https://github.com/davad00/DNS-s-Speed-Test"
 
 [dependencies]
 eframe = "0.29"

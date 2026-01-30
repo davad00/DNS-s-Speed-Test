@@ -66,17 +66,15 @@ git init
 git add .
 git commit -m "Initial commit: DNS Speed Tester GUI"
 git branch -M main
-git remote add origin https://github.com/yourusername/dns-speed-tester.git
+git remote add origin https://github.com/davad00/DNS-s-Speed-Test.git
 git push -u origin main
 ```
 
 ### 4. Customize the Project
 
 Update these files with your information:
-- `README.md` - Replace "yourusername" with your GitHub username
-- `Cargo.toml` - Update author name and email
-- `LICENSE` - Update copyright holder name
-- `QUICKSTART.md` - Update GitHub URLs
+- `Cargo.toml` - Update author name and email if desired
+- `LICENSE` - Update copyright holder name if desired
 
 ### 5. Create a Release
 
@@ -160,7 +158,7 @@ If you encounter issues:
 1. Check the build output for errors
 2. Ensure all dependencies are installed
 3. Try `cargo clean` then rebuild
-4. Open an issue on GitHub
+4. Open an issue on GitHub: https://github.com/davad00/DNS-s-Speed-Test/issues
 
 ## License
 

@@ -7,8 +7,8 @@ Thank you for your interest in contributing! Here's how you can help.
 1. Install Rust: https://rustup.rs/
 2. Clone the repository:
 ```bash
-git clone https://github.com/yourusername/dns-speed-tester.git
-cd dns-speed-tester
+git clone https://github.com/davad00/DNS-s-Speed-Test.git
+cd DNS-s-Speed-Test
 ```
 3. Build and run:
 ```bash
@@ -18,7 +18,7 @@ cargo run
 ## Project Structure
 
 ```
-dns-speed-tester/
+DNS-s-Speed-Test/
 ├── src/
 │   ├── main.rs          # Application entry point
 │   ├── ui.rs            # GUI implementation (egui)
